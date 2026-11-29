@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:39:02+00:00",
+ "generated": "2026-11-29T18:58:39+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -9,16 +9,16 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12855,
-  "role": 161,
-  "us": 118,
-  "experience": 71,
-  "kept": 68
+  "scanned": 12868,
+  "role": 160,
+  "us": 117,
+  "experience": 70,
+  "kept": 67
  },
  "new_window_days": 3,
  "new_count": 1,
  "counts": {
-  "entry": 16,
+  "entry": 15,
   "internship": 17,
   "unverified": 35
  },
@@ -202,18 +202,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-10-08"
-  },
-  {
-   "id": "gh:zocdoc:8335345",
-   "source": "greenhouse",
-   "company": "zocdoc",
-   "title": "Data Scientist",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8335345",
-   "posted": "2026-10-29",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-10-30"
   },
   {
    "id": "gh:coinbase:8175471",
