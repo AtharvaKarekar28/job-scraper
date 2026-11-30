@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:58:39+00:00",
+ "generated": "2026-11-30T23:53:34+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -9,17 +9,17 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12868,
-  "role": 160,
-  "us": 117,
-  "experience": 70,
-  "kept": 67
+  "scanned": 12754,
+  "role": 155,
+  "us": 113,
+  "experience": 66,
+  "kept": 64
  },
  "new_window_days": 3,
- "new_count": 1,
+ "new_count": 0,
  "counts": {
   "entry": 15,
-  "internship": 17,
+  "internship": 14,
   "unverified": 35
  },
  "jobs": [
@@ -312,48 +312,12 @@
    "first_seen": "2026-10-01"
   },
   {
-   "id": "gh:pinterest:8140389",
-   "source": "greenhouse",
-   "company": "pinterest",
-   "title": "Master's University Grad Data Scientist (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
-   "posted": "2026-10-01",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-10-01"
-  },
-  {
-   "id": "gh:pinterest:8140219",
-   "source": "greenhouse",
-   "company": "pinterest",
-   "title": "Master's University Grad Machine Learning Engineer 2027 (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140219",
-   "posted": "2026-10-01",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-10-01"
-  },
-  {
    "id": "gh:pinterest:8140169",
    "source": "greenhouse",
    "company": "pinterest",
    "title": "PhD Data Science Internship 2027 (USA)",
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
-   "posted": "2026-10-01",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-10-01"
-  },
-  {
-   "id": "gh:pinterest:8140363",
-   "source": "greenhouse",
-   "company": "pinterest",
-   "title": "PhD University Grad Machine Learning Engineer (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140363",
    "posted": "2026-10-01",
    "years": null,
    "tier": "internship",
