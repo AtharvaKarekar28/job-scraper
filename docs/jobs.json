@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:53:34+00:00",
+ "generated": "2026-12-02T08:26:16+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -9,14 +9,14 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12754,
-  "role": 155,
-  "us": 113,
+  "scanned": 12750,
+  "role": 148,
+  "us": 109,
   "experience": 66,
   "kept": 64
  },
  "new_window_days": 3,
- "new_count": 0,
+ "new_count": 2,
  "counts": {
   "entry": 15,
   "internship": 14,
@@ -46,18 +46,6 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "gh:affirm:7815952003",
-   "source": "greenhouse",
-   "company": "affirm",
-   "title": "Quantitative Analyst II (Capital Structuring & Analytics)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7815952003",
-   "posted": "2026-08-28",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-09-13"
   },
   {
    "id": "gh:attentive:4471774009",
@@ -106,6 +94,18 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-10-05"
+  },
+  {
+   "id": "gh:okta:8431562",
+   "source": "greenhouse",
+   "company": "okta",
+   "title": "Customer Support Strategy & Operations Analyst",
+   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+   "url": "https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562",
+   "posted": "2026-12-01",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "gh:pinterest:8213988",
@@ -444,6 +444,18 @@
    "first_seen": "2026-10-27"
   },
   {
+   "id": "lv:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba",
+   "source": "lever",
+   "company": "matchgroup",
+   "title": "Data Scientist II, Marketing Analytics",
+   "location": "Los Angeles, California",
+   "url": "https://jobs.lever.co/matchgroup/532a9890-d9c5-4898-bf21-35dbfce85bba",
+   "posted": "2026-12-01",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "ab:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8",
    "source": "ashby",
    "company": "openai",
@@ -526,18 +538,6 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "ab:openai:3ac187b2-dd75-4acd-b285-51ae6e603dbd",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Data Scientist, Real Estate & Workplace",
-   "location": "San Francisco, Mountain View",
-   "url": "https://jobs.ashbyhq.com/openai/3ac187b2-dd75-4acd-b285-51ae6e603dbd",
-   "posted": "2026-08-20",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-09-13"
   },
   {
    "id": "ab:openai:90c711dc-5f50-46e3-a5ab-82359a56d683",
