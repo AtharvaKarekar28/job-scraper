@@ -1,26 +1,28 @@
 {
- "generated": "2026-12-02T08:26:16+00:00",
+ "generated": "2026-12-03T13:04:51+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
   "greenhouse:postman HTTP 404",
   "greenhouse:amplitude HTTP 404",
   "lever:anyscale HTTP 404",
-  "ashby:browserbase HTTP 404"
+  "ashby:hex URLError",
+  "ashby:browserbase HTTP 404",
+  "ashby:knock URLError"
  ],
  "funnel": {
-  "scanned": 12750,
-  "role": 148,
+  "scanned": 12717,
+  "role": 145,
   "us": 109,
-  "experience": 66,
-  "kept": 64
+  "experience": 67,
+  "kept": 65
  },
  "new_window_days": 3,
- "new_count": 2,
+ "new_count": 4,
  "counts": {
   "entry": 15,
   "internship": 14,
-  "unverified": 35
+  "unverified": 36
  },
  "jobs": [
   {
@@ -108,6 +110,18 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "gh:peloton:8414015",
+   "source": "greenhouse",
+   "company": "peloton",
+   "title": "Marketing Data Scientist",
+   "location": "New York, New York",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015",
+   "posted": "2026-12-02",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "gh:pinterest:8213988",
    "source": "greenhouse",
    "company": "pinterest",
@@ -178,18 +192,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-11-24"
-  },
-  {
-   "id": "gh:stripe:8189909",
-   "source": "greenhouse",
-   "company": "stripe",
-   "title": "Data Analyst, SF",
-   "location": "San Francisco",
-   "url": "https://stripe.com/jobs/search?gh_jid=8189909",
-   "posted": "2026-09-10",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-11-05"
   },
   {
    "id": "gh:stripe:8243617",
@@ -730,6 +732,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "gh:reddit:8433778",
+   "source": "greenhouse",
+   "company": "reddit",
+   "title": "Machine Learning Engineer",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778",
+   "posted": "2026-12-02",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "lv:ro:3910baa9-f961-4380-ad0a-01deec07f7a2",
