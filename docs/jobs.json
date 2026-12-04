@@ -1,28 +1,26 @@
 {
- "generated": "2026-12-03T13:04:51+00:00",
+ "generated": "2026-12-04T19:34:19+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
   "greenhouse:postman HTTP 404",
   "greenhouse:amplitude HTTP 404",
   "lever:anyscale HTTP 404",
-  "ashby:hex URLError",
-  "ashby:browserbase HTTP 404",
-  "ashby:knock URLError"
+  "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12717,
-  "role": 145,
-  "us": 109,
+  "scanned": 12773,
+  "role": 146,
+  "us": 107,
   "experience": 67,
   "kept": 65
  },
  "new_window_days": 3,
- "new_count": 4,
+ "new_count": 5,
  "counts": {
-  "entry": 15,
+  "entry": 16,
   "internship": 14,
-  "unverified": 36
+  "unverified": 35
  },
  "jobs": [
   {
@@ -38,28 +36,16 @@
    "first_seen": "2026-11-13"
   },
   {
-   "id": "gh:oscar:8286491",
+   "id": "gh:stripe:8346831",
    "source": "greenhouse",
-   "company": "oscar",
-   "title": "Operations Analyst, Plan Loading",
-   "location": "Remote",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8286491",
-   "posted": "2026-10-23",
+   "company": "stripe",
+   "title": "Data Scientist, FX Quantitative Research",
+   "location": "New York, NY",
+   "url": "https://stripe.com/jobs/search?gh_jid=8346831",
+   "posted": "2026-11-02",
    "years": 1,
    "tier": "entry",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "gh:attentive:4471774009",
-   "source": "greenhouse",
-   "company": "attentive",
-   "title": "Legal Operations Analyst",
-   "location": "New York, NY (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/attentive/jobs/4471774009",
-   "posted": "2026-10-28",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-10-29"
+   "first_seen": "2026-11-02"
   },
   {
    "id": "gh:brex:8783482002",
@@ -182,6 +168,18 @@
    "first_seen": "2026-11-12"
   },
   {
+   "id": "ab:sierra:375aac8b-28f9-4122-b739-706b2c8565bb",
+   "source": "ashby",
+   "company": "sierra",
+   "title": "Marketing Operations Analyst",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/Sierra/375aac8b-28f9-4122-b739-706b2c8565bb",
+   "posted": "2026-12-03",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "ab:sierra:03424869-528d-4db1-b099-5d7f736d1a39",
    "source": "ashby",
    "company": "sierra",
@@ -192,6 +190,18 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "gh:sofi:8002649003",
+   "source": "greenhouse",
+   "company": "sofi",
+   "title": "Marketing Data Scientist",
+   "location": "United States",
+   "url": "https://sofi.com/careers/job/8002649003?gh_jid=8002649003",
+   "posted": "2026-09-22",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-09-23"
   },
   {
    "id": "gh:stripe:8243617",
@@ -648,18 +658,6 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-11-05"
-  },
-  {
-   "id": "lv:palantir:5f3f9547-2aea-4ac2-995d-e8fa53b16e39",
-   "source": "lever",
-   "company": "palantir",
-   "title": "Operations Analyst - US Government Security",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/palantir/5f3f9547-2aea-4ac2-995d-e8fa53b16e39",
-   "posted": "2026-10-09",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-10-12"
   },
   {
    "id": "lv:palantir:a468565d-8502-4baf-8788-b7ffe233b725",
