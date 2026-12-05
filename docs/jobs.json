@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:34:19+00:00",
+ "generated": "2026-12-05T19:01:42+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -9,18 +9,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12773,
-  "role": 146,
+  "scanned": 12817,
+  "role": 145,
   "us": 107,
-  "experience": 67,
-  "kept": 65
+  "experience": 68,
+  "kept": 66
  },
  "new_window_days": 3,
- "new_count": 5,
+ "new_count": 6,
  "counts": {
   "entry": 16,
   "internship": 14,
-  "unverified": 35
+  "unverified": 36
  },
  "jobs": [
   {
@@ -526,6 +526,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-13"
+  },
+  {
+   "id": "ab:openai:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Data Scientist, Experimentation Partnerships",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+   "posted": "2026-12-04",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "ab:openai:f6cada21-0f54-4d8a-884e-e3c64edd4789",
