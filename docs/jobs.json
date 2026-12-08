@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:16:36+00:00",
+ "generated": "2026-12-08T22:11:17+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12680,
-  "role": 146,
-  "us": 107,
-  "experience": 70,
-  "kept": 67
+  "scanned": 12626,
+  "role": 147,
+  "us": 108,
+  "experience": 72,
+  "kept": 69
  },
  "new_window_days": 3,
- "new_count": 2,
+ "new_count": 4,
  "counts": {
-  "entry": 16,
-  "internship": 14,
-  "unverified": 37
+  "entry": 18,
+  "internship": 13,
+  "unverified": 38
  },
  "jobs": [
   {
@@ -35,6 +35,18 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-11-13"
+  },
+  {
+   "id": "gh:coinbase:8447396",
+   "source": "greenhouse",
+   "company": "coinbase",
+   "title": "Data Analytics Engineer",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+   "posted": "2026-12-08",
+   "years": 1,
+   "tier": "entry",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "gh:stripe:8346831",
@@ -59,6 +71,18 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-10-02"
+  },
+  {
+   "id": "ab:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+   "source": "ashby",
+   "company": "decagon",
+   "title": "Data Scientist, Analytics",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+   "posted": "2026-12-08",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-11-20"
   },
   {
    "id": "gh:discord:8942144002",
@@ -265,18 +289,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "gh:figma:6178851004",
-   "source": "greenhouse",
-   "company": "figma",
-   "title": "Data Engineer Intern (2027)",
-   "location": "San Francisco, CA • New York, NY",
-   "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
-   "posted": "2026-09-23",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-09-24"
-  },
-  {
    "id": "gh:figma:6200626004",
    "source": "greenhouse",
    "company": "figma",
@@ -467,6 +479,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "lv:matchgroup:613fab0e-1e84-4604-9fae-08785c3a792e",
+   "source": "lever",
+   "company": "matchgroup",
+   "title": "Machine Learning Engineer II",
+   "location": "Palo Alto, California, Los Angeles, California",
+   "url": "https://jobs.lever.co/matchgroup/613fab0e-1e84-4604-9fae-08785c3a792e",
+   "posted": "2026-06-02",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "ab:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8",
