@@ -1,26 +1,27 @@
 {
- "generated": "2026-12-06T19:00:24+00:00",
+ "generated": "2026-12-08T00:16:36+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
   "greenhouse:postman HTTP 404",
+  "greenhouse:cribl HTTP 404",
   "greenhouse:amplitude HTTP 404",
   "lever:anyscale HTTP 404",
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12818,
-  "role": 145,
+  "scanned": 12680,
+  "role": 146,
   "us": 107,
-  "experience": 68,
-  "kept": 66
+  "experience": 70,
+  "kept": 67
  },
  "new_window_days": 3,
- "new_count": 4,
+ "new_count": 2,
  "counts": {
   "entry": 16,
   "internship": 14,
-  "unverified": 36
+  "unverified": 37
  },
  "jobs": [
   {
@@ -790,6 +791,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-13"
+  },
+  {
+   "id": "gh:stripe:8404120",
+   "source": "greenhouse",
+   "company": "stripe",
+   "title": "Recruiting Business Operations Analyst",
+   "location": "US-Remote, Chicago, Atlanta",
+   "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+   "posted": "2026-12-07",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "ab:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
