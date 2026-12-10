@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:11:17+00:00",
+ "generated": "2026-12-10T01:14:53+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12626,
-  "role": 147,
-  "us": 108,
-  "experience": 72,
-  "kept": 69
+  "scanned": 12559,
+  "role": 138,
+  "us": 105,
+  "experience": 69,
+  "kept": 65
  },
  "new_window_days": 3,
- "new_count": 4,
+ "new_count": 3,
  "counts": {
-  "entry": 18,
+  "entry": 17,
   "internship": 13,
-  "unverified": 38
+  "unverified": 35
  },
  "jobs": [
   {
@@ -47,18 +47,6 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "gh:stripe:8346831",
-   "source": "greenhouse",
-   "company": "stripe",
-   "title": "Data Scientist, FX Quantitative Research",
-   "location": "New York, NY",
-   "url": "https://stripe.com/jobs/search?gh_jid=8346831",
-   "posted": "2026-11-02",
-   "years": 1,
-   "tier": "entry",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "gh:brex:8783482002",
@@ -769,18 +757,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "gh:reddit:8433778",
-   "source": "greenhouse",
-   "company": "reddit",
-   "title": "Machine Learning Engineer",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778",
-   "posted": "2026-12-02",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "lv:ro:3910baa9-f961-4380-ad0a-01deec07f7a2",
    "source": "lever",
    "company": "ro",
@@ -791,30 +767,6 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-17"
-  },
-  {
-   "id": "lv:spotify:1bbaf909-5ff3-4ed6-87ca-f7ff007a169c",
-   "source": "lever",
-   "company": "spotify",
-   "title": "Data Scientist - Music Mission",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/spotify/1bbaf909-5ff3-4ed6-87ca-f7ff007a169c",
-   "posted": "2026-06-22",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-09-13"
-  },
-  {
-   "id": "lv:spotify:56ea6f2e-f20b-4e46-ab94-d3eb0a89482d",
-   "source": "lever",
-   "company": "spotify",
-   "title": "Data Scientist - Music Promotion",
-   "location": "New York, NY",
-   "url": "https://jobs.lever.co/spotify/56ea6f2e-f20b-4e46-ab94-d3eb0a89482d",
-   "posted": "2026-09-10",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-09-13"
   },
   {
    "id": "gh:stripe:8404120",
