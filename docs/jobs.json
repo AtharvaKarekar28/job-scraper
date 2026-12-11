@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:14:53+00:00",
+ "generated": "2026-12-11T04:04:54+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12559,
-  "role": 138,
-  "us": 105,
-  "experience": 69,
-  "kept": 65
+  "scanned": 12569,
+  "role": 134,
+  "us": 102,
+  "experience": 67,
+  "kept": 63
  },
  "new_window_days": 3,
- "new_count": 3,
+ "new_count": 1,
  "counts": {
   "entry": 17,
   "internship": 13,
-  "unverified": 35
+  "unverified": 33
  },
  "jobs": [
   {
@@ -469,18 +469,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "lv:matchgroup:613fab0e-1e84-4604-9fae-08785c3a792e",
-   "source": "lever",
-   "company": "matchgroup",
-   "title": "Machine Learning Engineer II",
-   "location": "Palo Alto, California, Los Angeles, California",
-   "url": "https://jobs.lever.co/matchgroup/613fab0e-1e84-4604-9fae-08785c3a792e",
-   "posted": "2026-06-02",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "ab:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8",
    "source": "ashby",
    "company": "openai",
@@ -767,18 +755,6 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-17"
-  },
-  {
-   "id": "gh:stripe:8404120",
-   "source": "greenhouse",
-   "company": "stripe",
-   "title": "Recruiting Business Operations Analyst",
-   "location": "US-Remote, Chicago, Atlanta",
-   "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-   "posted": "2026-12-07",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-12-08"
   },
   {
    "id": "ab:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
