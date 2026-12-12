@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T04:04:54+00:00",
+ "generated": "2026-12-12T03:55:10+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,9 +10,9 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12569,
-  "role": 134,
-  "us": 102,
+  "scanned": 12622,
+  "role": 136,
+  "us": 104,
   "experience": 67,
   "kept": 63
  },
@@ -47,6 +47,18 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "gh:anthropic:5507727008",
+   "source": "greenhouse",
+   "company": "anthropic",
+   "title": "Discovery Operations Analyst",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+   "posted": "2026-12-11",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "gh:brex:8783482002",
@@ -102,7 +114,7 @@
    "company": "okta",
    "title": "Customer Support Strategy & Operations Analyst",
    "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
-   "url": "https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431562",
    "posted": "2026-12-01",
    "years": 2,
    "tier": "entry",
@@ -179,18 +191,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-11-12"
-  },
-  {
-   "id": "ab:sierra:375aac8b-28f9-4122-b739-706b2c8565bb",
-   "source": "ashby",
-   "company": "sierra",
-   "title": "Marketing Operations Analyst",
-   "location": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/Sierra/375aac8b-28f9-4122-b739-706b2c8565bb",
-   "posted": "2026-12-03",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-12-04"
   },
   {
    "id": "ab:sierra:03424869-528d-4db1-b099-5d7f736d1a39",
