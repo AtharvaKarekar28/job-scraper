@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T03:55:10+00:00",
+ "generated": "2026-12-13T02:31:39+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12622,
-  "role": 136,
-  "us": 104,
-  "experience": 67,
-  "kept": 63
+  "scanned": 12621,
+  "role": 137,
+  "us": 105,
+  "experience": 66,
+  "kept": 62
  },
  "new_window_days": 3,
  "new_count": 1,
  "counts": {
   "entry": 17,
   "internship": 13,
-  "unverified": 33
+  "unverified": 32
  },
  "jobs": [
   {
@@ -767,18 +767,6 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "gh:twilio:8240487",
-   "source": "greenhouse",
-   "company": "twilio",
-   "title": "Machine Learning Engineer 2",
-   "location": "Remote - US",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8240487",
-   "posted": "2026-10-28",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-10-29"
   }
  ]
 }
