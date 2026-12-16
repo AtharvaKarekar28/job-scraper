@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:12:43+00:00",
+ "generated": "2026-12-16T04:55:15+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,17 +10,17 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12539,
-  "role": 136,
-  "us": 104,
+  "scanned": 12512,
+  "role": 131,
+  "us": 99,
   "experience": 64,
-  "kept": 60
+  "kept": 61
  },
  "new_window_days": 3,
  "new_count": 2,
  "counts": {
   "entry": 16,
-  "internship": 13,
+  "internship": 14,
   "unverified": 31
  },
  "jobs": [
@@ -275,6 +275,18 @@
    "years": null,
    "tier": "internship",
    "first_seen": "2026-09-22"
+  },
+  {
+   "id": "gh:instacart:8487902",
+   "source": "greenhouse",
+   "company": "instacart",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "location": "United States - Remote",
+   "url": "https://instacart.careers/job/?gh_jid=8487902",
+   "posted": "2026-12-15",
+   "years": null,
+   "tier": "internship",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "lv:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff",
