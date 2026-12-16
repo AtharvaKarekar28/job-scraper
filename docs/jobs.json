@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:55:15+00:00",
+ "generated": "2026-12-16T20:07:49+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,9 +10,9 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12512,
-  "role": 131,
-  "us": 99,
+  "scanned": 12522,
+  "role": 134,
+  "us": 101,
   "experience": 64,
   "kept": 61
  },
