@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:07:49+00:00",
+ "generated": "2026-12-17T17:02:22+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12522,
-  "role": 134,
-  "us": 101,
-  "experience": 64,
-  "kept": 61
+  "scanned": 12540,
+  "role": 138,
+  "us": 105,
+  "experience": 68,
+  "kept": 65
  },
  "new_window_days": 3,
- "new_count": 2,
+ "new_count": 6,
  "counts": {
-  "entry": 16,
-  "internship": 14,
-  "unverified": 31
+  "entry": 18,
+  "internship": 15,
+  "unverified": 32
  },
  "jobs": [
   {
@@ -49,6 +49,18 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "gh:mongodb:8488379",
+   "source": "greenhouse",
+   "company": "mongodb",
+   "title": "Business Operations Analyst",
+   "location": "New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8488379",
+   "posted": "2026-12-16",
+   "years": 1,
+   "tier": "entry",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "gh:anthropic:5507727008",
    "source": "greenhouse",
    "company": "anthropic",
@@ -71,6 +83,18 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-10-02"
+  },
+  {
+   "id": "gh:datadog:8494463",
+   "source": "greenhouse",
+   "company": "datadog",
+   "title": "Legal Operations Analyst",
+   "location": "New York, New York, USA",
+   "url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463",
+   "posted": "2026-12-17",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "ab:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
@@ -275,6 +299,18 @@
    "years": null,
    "tier": "internship",
    "first_seen": "2026-09-22"
+  },
+  {
+   "id": "gh:instacart:8488275",
+   "source": "greenhouse",
+   "company": "instacart",
+   "title": "Data Science PhD Intern",
+   "location": "United States - Remote",
+   "url": "https://instacart.careers/job/?gh_jid=8488275",
+   "posted": "2026-12-16",
+   "years": null,
+   "tier": "internship",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "gh:instacart:8487902",
@@ -743,6 +779,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-17"
+  },
+  {
+   "id": "gh:robinhood:8477149",
+   "source": "greenhouse",
+   "company": "robinhood",
+   "title": "Data Scientist Product, Corporate Strategy",
+   "location": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
+   "posted": "2026-12-14",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "ab:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
