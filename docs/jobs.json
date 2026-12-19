@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:35:41+00:00",
+ "generated": "2026-12-19T15:40:01+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,16 +10,16 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12487,
-  "role": 137,
-  "us": 105,
-  "experience": 68,
-  "kept": 65
+  "scanned": 12484,
+  "role": 138,
+  "us": 106,
+  "experience": 69,
+  "kept": 66
  },
  "new_window_days": 3,
  "new_count": 6,
  "counts": {
-  "entry": 18,
+  "entry": 19,
   "internship": 15,
   "unverified": 32
  },
@@ -47,6 +47,18 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "gh:gusto:8477513",
+   "source": "greenhouse",
+   "company": "gusto",
+   "title": "Credit Operations Analyst",
+   "location": "Denver, CO - Hybrid",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8477513",
+   "posted": "2026-12-18",
+   "years": 1,
+   "tier": "entry",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "gh:mongodb:8488379",
