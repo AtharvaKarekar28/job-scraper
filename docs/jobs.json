@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:55:46+00:00",
+ "generated": "2026-12-21T20:01:33+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12471,
-  "role": 138,
+  "scanned": 12421,
+  "role": 137,
   "us": 106,
-  "experience": 69,
-  "kept": 66
+  "experience": 68,
+  "kept": 65
  },
  "new_window_days": 3,
- "new_count": 5,
+ "new_count": 4,
  "counts": {
-  "entry": 19,
-  "internship": 15,
-  "unverified": 32
+  "entry": 18,
+  "internship": 13,
+  "unverified": 34
  },
  "jobs": [
   {
@@ -133,18 +133,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "gh:elastic:8244449",
-   "source": "greenhouse",
-   "company": "elastic",
-   "title": "Analytics Engineer, HR Analytics",
-   "location": "United States",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449",
-   "posted": "2026-10-05",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-10-05"
-  },
-  {
    "id": "gh:okta:8431562",
    "source": "greenhouse",
    "company": "okta",
@@ -253,16 +241,16 @@
    "first_seen": "2026-09-23"
   },
   {
-   "id": "gh:coinbase:8175471",
+   "id": "gh:airbnb:8506861",
    "source": "greenhouse",
-   "company": "coinbase",
-   "title": "Analytics Engineer Intern",
-   "location": "Hybrid - New York, NY",
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "posted": "2026-09-08",
+   "company": "airbnb",
+   "title": "Data Science Intern, Guest & Host (PhD)",
+   "location": "San Francisco, CA",
+   "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+   "posted": "2026-12-21",
    "years": null,
    "tier": "internship",
-   "first_seen": "2026-09-13"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "gh:coinbase:8175441",
@@ -385,18 +373,6 @@
    "first_seen": "2026-10-01"
   },
   {
-   "id": "gh:stripe:8194291",
-   "source": "greenhouse",
-   "company": "stripe",
-   "title": "Data Analyst, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-   "posted": "2026-10-01",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-10-01"
-  },
-  {
    "id": "gh:stripe:8333074",
    "source": "greenhouse",
    "company": "stripe",
@@ -407,18 +383,6 @@
    "years": null,
    "tier": "internship",
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "gh:stripe:8194283",
-   "source": "greenhouse",
-   "company": "stripe",
-   "title": "PhD Data Scientist, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-   "posted": "2026-10-01",
-   "years": null,
-   "tier": "internship",
-   "first_seen": "2026-10-01"
   },
   {
    "id": "gh:stripe:8328662",
@@ -455,6 +419,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-09-15"
+  },
+  {
+   "id": "gh:anthropic:5515221008",
+   "source": "greenhouse",
+   "company": "anthropic",
+   "title": "Sanctions Operations Analyst",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008",
+   "posted": "2026-12-21",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "gh:anthropic:5462966008",
@@ -779,6 +755,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "ab:resend:c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b",
+   "source": "ashby",
+   "company": "resend",
+   "title": "Data Engineer",
+   "location": "Americas",
+   "url": "https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b",
+   "posted": "2026-12-21",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "lv:ro:3910baa9-f961-4380-ad0a-01deec07f7a2",
