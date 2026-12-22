@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:01:33+00:00",
+ "generated": "2026-12-22T17:49:16+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12421,
-  "role": 137,
-  "us": 106,
+  "scanned": 12422,
+  "role": 139,
+  "us": 107,
   "experience": 68,
   "kept": 65
  },
  "new_window_days": 3,
  "new_count": 4,
  "counts": {
-  "entry": 18,
+  "entry": 17,
   "internship": 13,
-  "unverified": 34
+  "unverified": 35
  },
  "jobs": [
   {
@@ -47,18 +47,6 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "gh:gusto:8477513",
-   "source": "greenhouse",
-   "company": "gusto",
-   "title": "Credit Operations Analyst",
-   "location": "Denver, CO - Hybrid",
-   "url": "https://job-boards.greenhouse.io/gusto/jobs/8477513",
-   "posted": "2026-12-18",
-   "years": 1,
-   "tier": "entry",
-   "first_seen": "2026-12-19"
   },
   {
    "id": "gh:mongodb:8488379",
@@ -425,7 +413,7 @@
    "source": "greenhouse",
    "company": "anthropic",
    "title": "Sanctions Operations Analyst",
-   "location": "San Francisco, CA | New York City, NY",
+   "location": "New York City, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515221008",
    "posted": "2026-12-21",
    "years": null,
@@ -755,6 +743,18 @@
    "years": null,
    "tier": "unverified",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "gh:peloton:8499629",
+   "source": "greenhouse",
+   "company": "peloton",
+   "title": "Machine Learning Engineer, CV",
+   "location": "New York, New York",
+   "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629",
+   "posted": "2026-12-21",
+   "years": null,
+   "tier": "unverified",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "ab:resend:c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b",
