@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:49:16+00:00",
+ "generated": "2026-12-23T17:42:16+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,43 +10,31 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12422,
-  "role": 139,
-  "us": 107,
-  "experience": 68,
-  "kept": 65
+  "scanned": 12384,
+  "role": 137,
+  "us": 105,
+  "experience": 66,
+  "kept": 63
  },
  "new_window_days": 3,
- "new_count": 4,
+ "new_count": 5,
  "counts": {
-  "entry": 17,
+  "entry": 15,
   "internship": 13,
   "unverified": 35
  },
  "jobs": [
   {
-   "id": "gh:alloy:8939980002",
+   "id": "gh:altruist:6304795004",
    "source": "greenhouse",
-   "company": "alloy",
-   "title": "Technical Partner Operations Analyst",
-   "location": "New York City",
-   "url": "https://www.alloy.com/about/jobs/detail?gh_jid=8939980002&gh_jid=8939980002",
-   "posted": "2026-11-13",
+   "company": "altruist",
+   "title": "Cashiering & Treasury Operations Analyst",
+   "location": "Dallas, TX",
+   "url": "https://altruist.com/join-altruist/6304795004?gh_jid=6304795004",
+   "posted": "2026-12-22",
    "years": 1,
    "tier": "entry",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "gh:coinbase:8447396",
-   "source": "greenhouse",
-   "company": "coinbase",
-   "title": "Data Analytics Engineer",
-   "location": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-   "posted": "2026-12-08",
-   "years": 1,
-   "tier": "entry",
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-23"
   },
   {
    "id": "gh:mongodb:8488379",
@@ -143,18 +131,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "gh:pinterest:8213988",
-   "source": "greenhouse",
-   "company": "pinterest",
-   "title": "Data Analytics Engineer II",
-   "location": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
-   "posted": "2026-09-18",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-09-19"
   },
   {
    "id": "gh:pinterest:7697137",
