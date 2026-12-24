@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:42:16+00:00",
+ "generated": "2026-12-24T17:31:12+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,16 +10,16 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12384,
-  "role": 137,
-  "us": 105,
-  "experience": 66,
-  "kept": 63
+  "scanned": 12356,
+  "role": 136,
+  "us": 104,
+  "experience": 65,
+  "kept": 62
  },
  "new_window_days": 3,
  "new_count": 5,
  "counts": {
-  "entry": 15,
+  "entry": 14,
   "internship": 13,
   "unverified": 35
  },
@@ -107,18 +107,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "gh:okta:8431562",
-   "source": "greenhouse",
-   "company": "okta",
-   "title": "Customer Support Strategy & Operations Analyst",
-   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431562",
-   "posted": "2026-12-01",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "gh:peloton:8414015",
