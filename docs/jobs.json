@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:15:24+00:00",
+ "generated": "2026-12-28T21:19:30+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,16 +10,16 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12345,
-  "role": 136,
-  "us": 104,
-  "experience": 65,
-  "kept": 62
+  "scanned": 12285,
+  "role": 134,
+  "us": 102,
+  "experience": 64,
+  "kept": 61
  },
  "new_window_days": 3,
  "new_count": 0,
  "counts": {
-  "entry": 14,
+  "entry": 13,
   "internship": 13,
   "unverified": 35
  },
@@ -47,18 +47,6 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-17"
-  },
-  {
-   "id": "gh:anthropic:5507727008",
-   "source": "greenhouse",
-   "company": "anthropic",
-   "title": "Discovery Operations Analyst",
-   "location": "New York City, NY; San Francisco, CA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
-   "posted": "2026-12-11",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-12-12"
   },
   {
    "id": "gh:brex:8783482002",
