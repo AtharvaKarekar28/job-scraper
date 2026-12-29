@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:19:30+00:00",
+ "generated": "2026-12-29T18:29:00+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,16 +10,16 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12285,
-  "role": 134,
-  "us": 102,
-  "experience": 64,
-  "kept": 61
+  "scanned": 12246,
+  "role": 135,
+  "us": 103,
+  "experience": 65,
+  "kept": 62
  },
  "new_window_days": 3,
- "new_count": 0,
+ "new_count": 1,
  "counts": {
-  "entry": 13,
+  "entry": 14,
   "internship": 13,
   "unverified": 35
  },
@@ -47,6 +47,18 @@
    "years": 1,
    "tier": "entry",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "gh:altruist:6307904004",
+   "source": "greenhouse",
+   "company": "altruist",
+   "title": "Advisor Operations Analyst",
+   "location": "Dallas, TX",
+   "url": "https://altruist.com/join-altruist/6307904004?gh_jid=6307904004",
+   "posted": "2026-12-29",
+   "years": 2,
+   "tier": "entry",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "gh:brex:8783482002",
