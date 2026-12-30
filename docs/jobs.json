@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:29:00+00:00",
+ "generated": "2026-12-30T23:14:32+00:00",
  "boards_polled": 104,
  "boards_failed": [
   "greenhouse:hightouch HTTP 404",
@@ -10,18 +10,18 @@
   "ashby:browserbase HTTP 404"
  ],
  "funnel": {
-  "scanned": 12246,
-  "role": 135,
-  "us": 103,
-  "experience": 65,
-  "kept": 62
+  "scanned": 12210,
+  "role": 134,
+  "us": 102,
+  "experience": 64,
+  "kept": 60
  },
  "new_window_days": 3,
  "new_count": 1,
  "counts": {
-  "entry": 14,
+  "entry": 13,
   "internship": 13,
-  "unverified": 35
+  "unverified": 34
  },
  "jobs": [
   {
@@ -71,18 +71,6 @@
    "years": 2,
    "tier": "entry",
    "first_seen": "2026-10-02"
-  },
-  {
-   "id": "gh:datadog:8494463",
-   "source": "greenhouse",
-   "company": "datadog",
-   "title": "Legal Operations Analyst",
-   "location": "New York, New York, USA",
-   "url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463",
-   "posted": "2026-12-17",
-   "years": 2,
-   "tier": "entry",
-   "first_seen": "2026-12-17"
   },
   {
    "id": "ab:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
@@ -347,18 +335,6 @@
    "years": null,
    "tier": "internship",
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "gh:airbnb:7826337",
-   "source": "greenhouse",
-   "company": "airbnb",
-   "title": "Machine Learning Engineer, Assistance Engineering",
-   "location": "Remote-USA",
-   "url": "https://careers.airbnb.com/positions/7826337?gh_jid=7826337",
-   "posted": "2026-04-20",
-   "years": null,
-   "tier": "unverified",
-   "first_seen": "2026-10-21"
   },
   {
    "id": "lv:alloy:985c832a-40f7-434d-9a24-d3aec381a48e",
